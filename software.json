@@ -1017,8 +1017,8 @@
       "name": "jolt",
       "summary": "Fast HTTP/1.1 & HTTP/2 load tester with a live terminal UI",
       "category": "cli",
-      "homepage": "https://github.com/ctxcode/jolt",
-      "repository": "https://github.com/ctxcode/jolt",
+      "homepage": "https://github.com/0xlorenz/jolt",
+      "repository": "https://github.com/0xlorenz/jolt",
       "tags": ["http", "benchmark", "load-test", "cli", "valk"],
       "detect": [
         {"os": "linux", "kind": "binary", "value": "jolt", "version_args": ["--version"]},
@@ -1026,9 +1026,9 @@
         {"os": "windows", "kind": "binary", "value": "jolt.exe", "version_args": ["--version"]}
       ],
       "methods": [
-        {"os": "linux", "kind": "sh", "install_cmd": "vman global install github.com/ctxcode/jolt", "uninstall_cmd": "vman global remove jolt"},
-        {"os": "macos", "kind": "sh", "install_cmd": "vman global install github.com/ctxcode/jolt", "uninstall_cmd": "vman global remove jolt"},
-        {"os": "windows", "kind": "powershell", "install_cmd": "vman global install github.com/ctxcode/jolt", "uninstall_cmd": "vman global remove jolt"}
+        {"os": "linux", "kind": "sh", "install_cmd": "vman global install github.com/0xlorenz/jolt", "uninstall_cmd": "vman global remove jolt"},
+        {"os": "macos", "kind": "sh", "install_cmd": "vman global install github.com/0xlorenz/jolt", "uninstall_cmd": "vman global remove jolt"},
+        {"os": "windows", "kind": "powershell", "install_cmd": "vman global install github.com/0xlorenz/jolt", "uninstall_cmd": "vman global remove jolt"}
       ],
       "configs": [],
       "depends": ["vman"]
