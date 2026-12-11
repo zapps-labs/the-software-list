@@ -1130,9 +1130,13 @@
       "category": "utilities",
       "homepage": "https://tryklakk.com/en/windows/",
       "tags": ["keyboard", "typing", "audio"],
+      "detect": [
+        {"os": "windows", "kind": "path", "value": "%LOCALAPPDATA%\\Programs\\Klakk\\Klakk.Windows.exe"}
+      ],
       "methods": [
         {"os": "windows", "kind": "winget", "package": "Klakk.Klakk"}
-      ]
+      ],
+      "configs": []
     },
     {
       "id": "kotlin",
