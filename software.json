@@ -1124,6 +1124,17 @@
       ]
     },
     {
+      "id": "klakk",
+      "name": "Klakk",
+      "summary": "Plays mechanical keyboard sounds while typing in Windows apps",
+      "category": "utilities",
+      "homepage": "https://tryklakk.com/en/windows/",
+      "tags": ["keyboard", "typing", "audio"],
+      "methods": [
+        {"os": "windows", "kind": "winget", "package": "Klakk.Klakk"}
+      ]
+    },
+    {
       "id": "kotlin",
       "name": "Kotlin",
       "summary": "Concise, statically typed programming language for JVM and multiplatform",
