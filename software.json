@@ -7,6 +7,7 @@
     "cli": "CLI Tools",
     "communication": "Communication",
     "development": "Development",
+    "education": "Education",
     "graphics": "Graphics",
     "media": "Media",
     "productivity": "Productivity",
@@ -1653,6 +1654,14 @@
         {"os": "windows", "kind": "winget", "package": "Microsoft.OpenJDK.21"}
       ],
       "configs": []
+    },
+    {
+      "id": "parle-francais",
+      "name": "Parle Français",
+      "summary": "Practise French pronunciation on iPhone and iPad with short dialogues and recorded replies",
+      "category": "education",
+      "homepage": "https://getparle.app/app/",
+      "tags": ["french", "pronunciation", "language-learning", "ios", "ipados"]
     },
     {
       "id": "php",
